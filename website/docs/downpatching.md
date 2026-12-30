@@ -100,9 +100,9 @@ This [Hitman WoA Patch Guide](https://docs.google.com/spreadsheets/d/1GE6sIyhl0d
   - Put this file into the folder you unzipped DepotDownloader to.
 - You may need the latest version of dotnet, especially if you use an older version of Visual Studio for programming.
   - Install here: https://dotnet.microsoft.com/en-us/download
-- If you plan to patch the files of your original game install to save disk space, right click Hitman WoA in your Steam Library > Properties > Updates > Only update this game when I launch it
-  - This will prevent Steam from trying to auto-update the game (in theory)
-  - [Screenshot for Reference](https://i.ibb.co/X7rMGRM/steamautoupdates.png)
+- If you plan to patch the files of your original game install to save disk space, right click Hitman WoA in your Steam Library > Properties > Updates > Automatic Updates > Wait until I launch the game (formerly "Only update this game when I launch it")
+  - This only delays updates: [starting the game from Steam installs a pending update first](https://steamvaults.org/blog/steam-automatic-update-schedule-control#play-without-updating), which can overwrite the downpatched files.
+  - [Screenshot for Reference (older Steam wording)](https://i.ibb.co/X7rMGRM/steamautoupdates.png)
 
 **Downpatch Instructions**
 
